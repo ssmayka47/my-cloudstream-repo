@@ -28,14 +28,14 @@
   {
     "url": "https://raw.githubusercontent.com/ssmayka47/my-cloudstream-repo/main/plugins/AniKoto.cs3",
     "status": 1,
-    "version": 6,
+    "version": 12,
     "name": "AniKoto",
     "internalName": "AniKoto",
     "authors": [
       "phisher98"
     ],
     "description": "AniKoto",
-    "fileSize": 81777,
+    "fileSize": 66384,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -44,7 +44,7 @@
     ],
     "iconUrl": "https://anikototv.to/AnikotoTheme/assets/images/favicon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-d9e69451709aa0386b1c99148239bf8e32c827e5fc4d603ef71095c889719e20"
+    "fileHash": "sha256-5ce4df1afde0bff6ebb41926c9ef1b70293117d1b50e9045315ef23d2cfebc03"
   },
   {
     "url": "https://raw.githubusercontent.com/ssmayka47/my-cloudstream-repo/main/plugins/AllWish.cs3",
@@ -68,10 +68,10 @@
   },
   {
     "iconUrl": "https://editorialge.com/wp-content/uploads/2023/07/Watch32..jpg",
-    "fileHash": "sha256-fac67d1362a2ae4bf85f5dc1e51c1875c1b584214699f472826f0e070263ae0c",
+    "fileHash": "sha256-370ff58df1d1b1aad25d50d748a59eb1b54e399d8b12b28289925e0049d7b76f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-    "fileSize": 48222,
+    "fileSize": 48276,
     "status": 1,
     "language": "en",
     "authors": [
@@ -81,7 +81,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 35,
+    "version": 37,
     "internalName": "Watch32",
     "description": "Watch32 is a Free Movies streaming site with over 10000 movies and TV-Series.",
     "url": "https://raw.githubusercontent.com/ssmayka47/my-cloudstream-repo/main/plugins/Watch32.cs3",
