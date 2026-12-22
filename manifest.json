@@ -7,14 +7,14 @@
     {
       "id": "moviebox-native-test",
       "name": "MovieBox (Native JS Test)",
-      "description": "Native Nuvio MovieBox provider from SA7ANI/cb-providers v1.1.0. Test separately from the existing CloudStream MovieBox v52; this is not a replacement.",
-      "version": "1.1.0",
+      "description": "Local MovieBox compatibility build: current-version compatibility, play-info/v2, movie parameter correction, and placeholder-clip rejection.",
+      "version": "1.2.0",
       "author": "Chole Bhature / SA7ANI",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "https://raw.githubusercontent.com/SA7ANI/cb-providers/main/providers/moviebox.js",
+      "filename": "https://raw.githubusercontent.com/ssmayka47/my-cloudstream-repo/refs/heads/repair/nuvio-tv-cloudstream-2026-12/plugins/moviebox-native.js",
       "enabled": true,
       "formats": [
         "mp4",
