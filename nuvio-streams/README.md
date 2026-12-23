@@ -1,6 +1,6 @@
-# Selected Streams for Nuvio
+# Selected Eclipsia Streams for Nuvio
 
-A small Nuvio plugin list with **four providers**. It does not bundle or copy their JavaScript files; Nuvio loads each provider directly from its upstream repository.
+A curated four-provider selection from the Eclipsia Nuvio collection. This repository keeps only the manifest; Nuvio downloads each provider script directly from Eclipsia's Codeberg source.
 
 ## Install
 
@@ -10,45 +10,35 @@ In Nuvio TV, open **Settings → Content & Discovery → Plugins → Add Reposit
 https://raw.githubusercontent.com/ssmayka47/my-cloudstream-repo/main/nuvio-streams/manifest.json
 ```
 
-Use the **Plugins** section, not **Addons**.
+Use **Plugins**, not **Addons**. After updating an existing installation, open the repository and choose **Refresh** so Nuvio downloads the new provider list.
 
 ## Included providers
 
-| Provider | Best use | Subtitle notes |
+| Provider | Upstream source | Notes |
 |---|---|---|
-| **MovieBox (Beta)** | Configurable audio and caption choices, where returned for a title | Set it to **Full** mode and captions to **All** or **Preferred**. Playback remains beta and is not confirmed. |
-| **CinemaBox** | Movies and series with English/Arabic catalogue matching | The script attaches subtitle tracks returned by the source API; availability varies by title. |
-| **FlixMomo** | English/Arabic-labelled stream source | The script does not attach separate subtitle URLs. |
-| **EgyBeest** | Arabic-oriented alternative source | The script does not attach separate subtitle URLs. |
+| **Mavonyx (MovieBox)** | MovieBox | Supports multiple audio variants and requests external caption tracks when the source API provides them. |
+| **Karnis (Castle)** | Castle | Has language-track selection and attaches subtitle tracks returned by the source. |
+| **Vornix (VegaMovies)** | VegaMovies | Focuses on higher-quality links; audio language depends on the release. |
+| **Hexion (111477)** | 111477 | Multilingual stream metadata; actual languages depend on the title and available releases. |
 
-Cineby.mom was removed from this selection because the original Cineby service announced its shutdown in August 2026; a similarly named domain is not proof that the original service or its stream backend is still operating.
+I interpreted your “MovieVix” reference as **Mavonyx**, the Eclipsia provider mapped to MovieBox. If you meant a different provider name, tell me and I can swap it in.
 
-### Why EgyDead is not included
+## Language and subtitles
 
-The currently available Arabic-Nuvio source tree does not expose a standalone `egydead.js` provider, and its current project notes report EgyDead as blocked by Cloudflare. EgyBeest is included as an Arabic-oriented alternative instead.
+The `contentLanguage` field describes the provider's broad content coverage. It does **not** guarantee that every stream has English audio or Arabic/English subtitles. Mavonyx and Karnis contain explicit subtitle-track retrieval; subtitle availability remains title-dependent. Audio options also vary by release.
 
-## English and Arabic subtitles
+Eclipsia's project documentation recommends configuring a TMDB API key under **Settings → Integrations → TMDB Enrichment** for more reliable matching.
 
-For broader subtitle coverage, use the separate **SubDL subtitle addon**. It is an *Addon*, not a plugin:
+## Scope and limitations
 
-1. Get a free SubDL API key from [SubDL](https://subdl.com/).
-2. Open [SubDL's Nuvio setup page](https://subdl.com/an/plugins/nuvio), enter the key, and select **English** and **Arabic**.
-3. Copy the private manifest URL it generates.
-4. In Nuvio, go to **Settings → Content & Discovery → Addons** and install that URL.
+- Four providers are enabled; the ShowBox/Pynvix entry is left out because its script requires a FebBox UI token.
+- The provider scripts are not copied into this repository. They are loaded from the upstream Eclipsia Codeberg project.
+- I have checked the provider names and code structure against the public Eclipsia source snapshot, but I cannot run actual playback tests on your Android TV from here.
+- Upstream websites, APIs, mirrors and stream availability can change independently of this manifest.
 
-Keep the generated URL private: it contains your API key. Subtitle matches remain title-dependent.
+## Upstream
 
-## Performance and limitations
+- Eclipsia website and install guidance: https://eclipsia.codeberg.page/
+- Eclipsia provider source: https://codeberg.org/eclipsia/nuvio-plugin
 
-- Only four providers are enabled; this avoids the 48-source parallel scraper.
-- The providers are loaded directly from upstream repositories, so upstream code or domain changes can affect them.
-- This is a configuration-only repository. No provider code has been copied or republished here.
-- The manifest and remote script URLs were checked, but actual playback has **not** been tested on your Android TV. Use Nuvio's **Test** button on each provider to inspect its diagnostics.
-
-## Upstream sources
-
-- MovieBox: [ArabibZ/nuvio-providers](https://github.com/ArabibZ/nuvio-providers)
-- CinemaBox: [mo7AmMeD64/nuvio-plugins](https://github.com/mo7AmMeD64/nuvio-plugins)
-- FlixMomo and EgyBeest: [SafaaSalam/Arabic-Nuvio](https://github.com/SafaaSalam/Arabic-Nuvio)
-
-This small manifest is an independent selection of upstream providers, not an official release by Nuvio or the upstream maintainers.
+This is an independent selection, not an official release by Nuvio or Eclipsia.
