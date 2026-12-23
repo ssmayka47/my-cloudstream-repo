@@ -16,7 +16,7 @@ Manifest: `manifest.json`
 
 `https://raw.githubusercontent.com/ssmayka47/my-cloudstream-repo/main/manifest.json`
 
-This currently exposes one isolated test provider: **MovieBox (Native JS Test) v1.2.0**, sourced from [SA7ANI/cb-providers](https://github.com/SA7ANI/cb-providers). The manifest points to a local compatibility fork at `plugins/moviebox-native.js`, with the upstream GPL-3.0 license preserved.
+This currently exposes one isolated test provider: **MovieBox (Native JS Test) v1.2.1**, sourced from [SA7ANI/cb-providers](https://github.com/SA7ANI/cb-providers). The manifest points to a local compatibility fork at `plugins/moviebox-native.js`, with the upstream GPL-3.0 license preserved.
 
 The native MovieBox test is intentionally a separate entry. Do not remove or overwrite the existing CloudStream MovieBox v52 until the native provider has been tested on-device.
 
@@ -25,9 +25,9 @@ The native MovieBox test is intentionally a separate entry. Do not remove or ove
 The manifest structure and provider entry were checked against Nuvio TV's native scraper manifest model. No on-device playback test has been performed yet.
 
 
-### MovieBox v1.2.0 local changes
+### MovieBox v1.2.1 local changes
 
-- Updated the client version code to avoid the rolling MovieBox upgrade-notice placeholder.
+- Restored the actual upstream client version code after removing an unverified max-int spoof.
 - Uses `play-info/v2` first and omits season/episode query parameters for movies.
-- Rejects known placeholder/ad URLs, attempts the documented recovery endpoint, then checks ordinary subject resource detectors.
+- Rejects known placeholder/ad URLs, uses the documented resource/v2 mirror endpoint, and sends isVip=true to resource-position/v2 recovery.
 - Original CloudStream MovieBox v52 remains unchanged.
