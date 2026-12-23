@@ -1,58 +1,101 @@
 {
-  "name": "Selected Streams",
-  "version": "1.0.1",
-  "description": "A small Nuvio scraper list: MovieBox, CinemaBox, FlixMomo and EgyBeest.",
+  "name": "Selected Eclipsia Streams",
+  "version": "1.0.2",
+  "description": "Four selected movie and TV providers from the Eclipsia Nuvio collection.",
   "author": "ssmayka47",
   "scrapers": [
     {
-      "id": "moviebox-beta",
-      "name": "MovieBox (Beta)",
-      "description": "Experimental MovieBox provider. Audio and caption choices depend on the selected title; playback is not verified.",
-      "version": "0.9.0",
-      "author": "ArabibZ",
-      "supportedTypes": ["movie", "tv"],
-      "filename": "https://raw.githubusercontent.com/ArabibZ/nuvio-providers/master/plugins/moviebox.js",
+      "id": "mavonyx",
+      "name": "Mavonyx (MovieBox)",
+      "description": "MovieBox source with multiple audio variants and external subtitle lookup where available.",
+      "version": "1.7.0",
+      "author": "Eclipsia",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://codeberg.org/eclipsia/nuvio-plugin/raw/branch/main/providers/mavonyx.js",
       "enabled": true,
-      "hasSettings": true,
-      "contentLanguage": ["en", "hi", "ta", "te", "ko", "ja", "zh", "bn", "ml", "kn"],
-      "formats": ["mp4", "mpd", "m3u8", "mkv"],
-      "supportsExternalPlayer": true
+      "formats": [
+        "mp4",
+        "m3u8",
+        "mpd"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi",
+        "bn"
+      ]
     },
     {
-      "id": "cinemabox",
-      "name": "CinemaBox",
-      "description": "CinemaBox API scraper for movies and series. The provider attaches subtitle tracks returned by the API; title availability varies.",
-      "version": "1.5",
-      "author": "mo7AmMeD64",
-      "supportedTypes": ["movie", "tv"],
-      "filename": "https://raw.githubusercontent.com/mo7AmMeD64/nuvio-plugins/main/providers/cinemabox.js",
+      "id": "karnis",
+      "name": "Karnis (Castle)",
+      "description": "Movie and series streams with selectable audio tracks and subtitle tracks when supplied by the source.",
+      "version": "1.6.0",
+      "author": "Eclipsia",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://codeberg.org/eclipsia/nuvio-plugin/raw/branch/main/providers/karnis.js",
       "enabled": true,
-      "formats": ["mp4"],
-      "contentLanguage": ["en", "ar"]
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi",
+        "bn"
+      ]
     },
     {
-      "id": "flixmomo",
-      "name": "FlixMomo",
-      "description": "English/Arabic-labelled stream source. Separate subtitle URLs are not attached by this script.",
-      "version": "2.1.2",
-      "author": "SafaaSalam",
-      "supportedTypes": ["movie", "tv"],
-      "filename": "https://raw.githubusercontent.com/SafaaSalam/Arabic-Nuvio/main/providers/flixmomo.js",
+      "id": "vornix",
+      "name": "Vornix (VegaMovies)",
+      "description": "Movie and series source focused on higher-quality links; audio labels depend on the release.",
+      "version": "1.7.0",
+      "author": "Eclipsia",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://codeberg.org/eclipsia/nuvio-plugin/raw/branch/main/providers/vornix.js",
       "enabled": true,
-      "hasSettings": true,
-      "contentLanguage": ["en", "ar"]
+      "formats": [
+        "m3u8",
+        "mp4",
+        "mkv"
+      ],
+      "contentLanguage": [
+        "en",
+        "hi"
+      ]
     },
     {
-      "id": "egybeest",
-      "name": "EgyBeest",
-      "description": "Arabic-oriented movie and series source. Separate subtitle URLs are not attached by this script.",
-      "version": "2.1.2",
-      "author": "SafaaSalam",
-      "supportedTypes": ["movie", "tv"],
-      "filename": "https://raw.githubusercontent.com/SafaaSalam/Arabic-Nuvio/main/providers/egybeest.js",
+      "id": "hexion",
+      "name": "Hexion (111477)",
+      "description": "Multilingual movie and series source with stream metadata where available.",
+      "version": "1.2.0",
+      "author": "Eclipsia",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://codeberg.org/eclipsia/nuvio-plugin/raw/branch/main/providers/hexion.js",
       "enabled": true,
-      "hasSettings": true,
-      "contentLanguage": ["ar"]
+      "formats": [
+        "mkv",
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en",
+        "bn",
+        "hi",
+        "ja",
+        "pt",
+        "ar"
+      ]
     }
   ]
 }
