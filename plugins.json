@@ -28,14 +28,14 @@
   {
     "url": "https://raw.githubusercontent.com/ssmayka47/my-cloudstream-repo/main/plugins/AniKoto.cs3",
     "status": 1,
-    "version": 6,
+    "version": 12,
     "name": "AniKoto",
     "internalName": "AniKoto",
     "authors": [
       "phisher98"
     ],
     "description": "AniKoto",
-    "fileSize": 81777,
+    "fileSize": 66384,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -44,7 +44,7 @@
     ],
     "iconUrl": "https://anikototv.to/AnikotoTheme/assets/images/favicon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-d9e69451709aa0386b1c99148239bf8e32c827e5fc4d603ef71095c889719e20"
+    "fileHash": "sha256-5ce4df1afde0bff6ebb41926c9ef1b70293117d1b50e9045315ef23d2cfebc03"
   },
   {
     "url": "https://raw.githubusercontent.com/ssmayka47/my-cloudstream-repo/main/plugins/AllWish.cs3",
@@ -68,10 +68,10 @@
   },
   {
     "iconUrl": "https://editorialge.com/wp-content/uploads/2023/07/Watch32..jpg",
-    "fileHash": "sha256-fac67d1362a2ae4bf85f5dc1e51c1875c1b584214699f472826f0e070263ae0c",
+    "fileHash": "sha256-370ff58df1d1b1aad25d50d748a59eb1b54e399d8b12b28289925e0049d7b76f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/NivinCNC/CNCVerse-Cloud-Stream-Extension",
-    "fileSize": 48222,
+    "fileSize": 48276,
     "status": 1,
     "language": "en",
     "authors": [
@@ -81,7 +81,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 35,
+    "version": 37,
     "internalName": "Watch32",
     "description": "Watch32 is a Free Movies streaming site with over 10000 movies and TV-Series.",
     "url": "https://raw.githubusercontent.com/ssmayka47/my-cloudstream-repo/main/plugins/Watch32.cs3",
@@ -112,14 +112,14 @@
   {
     "url": "https://raw.githubusercontent.com/ssmayka47/my-cloudstream-repo/main/plugins/Yacintv.cs3",
     "status": 1,
-    "version": 1,
+    "version": 2,
     "name": "Yacintv",
     "internalName": "Yacintv",
     "authors": [
       "Abodabodd"
     ],
     "description": "",
-    "fileSize": 24443,
+    "fileSize": 24530,
     "repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
     "language": "ar",
     "tvTypes": [
@@ -129,40 +129,40 @@
     ],
     "iconUrl": "https://yt3.googleusercontent.com/ulm35tweg3do5istps0TgCjMmJSVczGUL2NIrXMwI1DDRi5ty29BIzQSUHVgqZN5CSo1PHhiA6M=s900-c-k-c0x00ffffff-no-rj",
     "apiVersion": 1,
-    "fileHash": "sha256-440fb181a313ab67f7d420f4a657eb02dcd65a0aa75df28db4e3994b5ba72c1d"
+    "fileHash": "sha256-282645028e2e635830ab529917235199858b72d70129bde5ccfc787b9ad5d513"
   },
   {
     "url": "https://raw.githubusercontent.com/ssmayka47/my-cloudstream-repo/main/plugins/Topcinema.cs3",
     "status": 1,
-    "version": 1,
+    "version": 2,
     "name": "TopCinema",
     "internalName": "Topcinema",
     "authors": [
       "Abodabodd"
     ],
     "description": "",
-    "fileSize": 30279,
+    "fileSize": 28642,
     "repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
     "language": "ar",
     "tvTypes": [
       "Movie",
-      "tvTypes"
+      "TvSeries"
     ],
     "iconUrl": "https://web8.topcinema.cam/wp-content/uploads/2023/05/cropped-icon-32x32.png",
     "apiVersion": 1,
-    "fileHash": "sha256-13467ab2b8e20372b12939fe4fdfad83741ecc43a6451af54089b185d509fe12"
+    "fileHash": "sha256-56477bc5e7813f11e8f261d4a765e030a9c6873fe2bc548ea40eac8cf92fc424"
   },
   {
-    "url": "https://raw.githubusercontent.com/ssmayka47/my-cloudstream-repo/main/plugins/Egydead.cs3",
+    "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Egydead.cs3",
     "status": 1,
-    "version": 1,
+    "version": 4,
     "name": "Egydead",
     "internalName": "Egydead",
     "authors": [
       "Abodabodd"
     ],
     "description": "",
-    "fileSize": 53726,
+    "fileSize": 194375,
     "repositoryUrl": "https://github.com/Abodabodd/re-3arabi",
     "language": "ar",
     "tvTypes": [
@@ -173,7 +173,7 @@
     ],
     "iconUrl": "https://yt3.googleusercontent.com/ytc/AIdro_kgVTM6DJtx3tcS4gkPOOPnwFXKNhsrFyMRigWOlWomuQ=s900-c-k-c0x00ffffff-no-rj",
     "apiVersion": 1,
-    "fileHash": "sha256-837684d369f62ef16deda7e23eb460eac3aae6b8f14183aef700bd203e9ccb3d"
+    "fileHash": "sha256-1c1c31fc1338d3439a90aacb6198326831a3e7af4d52e7aef5b14f30d0397b05"
   },
   {
     "iconUrl": "https://img.utdstc.com/icon/dc7/59a/dc759aeb96e27c35acb29d74236106db8181ee6c6730c67002d710f1e54c2a1d:200",
