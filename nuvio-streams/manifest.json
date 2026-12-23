@@ -1,7 +1,7 @@
 {
   "name": "Selected Eclipsia Streams",
-  "version": "1.0.3",
-  "description": "Four selected movie and TV providers. Provider JavaScript is hosted locally in this repository.",
+  "version": "1.0.4",
+  "description": "Selected movie and TV providers, including a unified multi-source fallback provider.",
   "author": "ssmayka47",
   "scrapers": [
     {
@@ -94,6 +94,28 @@
         "ja",
         "pt",
         "ar"
+      ]
+    },
+    {
+      "id": "arabic-nuvio",
+      "name": "Arabic Nuvio (Multi-source)",
+      "description": "Unified fallback scraper searching multiple Arabic and international movie/TV sources in parallel, including Cineby, FlixMomo, EgyBeest, Akwam, MyCima and others. Availability varies by title and region.",
+      "version": "2.1.2",
+      "author": "SafaaSalam",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/arabic-nuvio.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8",
+        "hls"
+      ],
+      "contentLanguage": [
+        "ar",
+        "en"
       ]
     }
   ]
