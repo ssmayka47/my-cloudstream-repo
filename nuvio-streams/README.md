@@ -25,8 +25,8 @@ The `contentLanguage` values describe broad provider coverage. They do not guara
 
 ## Source and maintenance
 
-The four JavaScript files are local copies from the public Eclipsia Nuvio source snapshot at https://github.com/alifa69/eclipsia-nuvio. That mirror states that Eclipsia migrated its active development to Codeberg, so these files are a pinned snapshot and will **not** automatically receive upstream updates. The included `LICENSE` file retains the upstream GPL-3.0 license.
+The four Eclipsia JavaScript files are local copies from the public Eclipsia Nuvio source snapshot at https://github.com/alifa69/eclipsia-nuvio. That mirror states that Eclipsia migrated its active development to Codeberg, so these files are a pinned snapshot and will **not** automatically receive upstream updates. The included `LICENSE` file retains the upstream GPL-3.0 license.
 
 Eclipsia recommends setting a TMDB API key under **Settings → Integrations → TMDB Enrichment** for more reliable matching.
 
-This is an independent selection, not an official release by Nuvio or Eclipsia. Actual stream availability and playback have not been tested on your Android TV.
+This is an independent selection, not an official release by Nuvio or Eclipsia. The additional Arabic Nuvio provider is copied from SafaaSalam/Arabic-Nuvio (GPL-3.0), pinned at its current public source revision. It is a broad fallback aggregator; it may return no result for titles unavailable in its source sites or blocked in your region. Actual stream availability and playback have not been tested on your Android TV.
