@@ -1,0 +1,68 @@
+{
+  "name": "Raidzak Nuvio",
+  "version": "1.0.0",
+  "description": "Clean Nuvio JS repository with three independent movie and TV providers.",
+  "author": "ssmayka47",
+  "scrapers": [
+    {
+      "id": "vixsrc",
+      "name": "VixSrc",
+      "description": "VixSrc movie and TV streams with HLS playback.",
+      "version": "1.0.0",
+      "author": "Tapframe community",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/vixsrc.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "hls"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "vidlink",
+      "name": "Vidlink",
+      "description": "Vidlink movie and TV streams with encrypted source handling.",
+      "version": "1.0.0",
+      "author": "Tapframe community",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/vidlink.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "vidnest",
+      "name": "Vidnest",
+      "description": "Vidnest movie and TV streams with AES-GCM source handling.",
+      "version": "1.0.0",
+      "author": "Tapframe community",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/vidnest.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ]
+    }
+  ]
+}
