@@ -1,13 +1,13 @@
 {
   "name": "Selected Streams",
-  "version": "1.0.0",
-  "description": "A small Nuvio TV scraper list: MovieBox, Cineby.mom, FlixMomo and EgyBeest.",
+  "version": "1.0.1",
+  "description": "A small Nuvio scraper list: MovieBox, CinemaBox, FlixMomo and EgyBeest.",
   "author": "ssmayka47",
   "scrapers": [
     {
       "id": "moviebox-beta",
       "name": "MovieBox (Beta)",
-      "description": "Configurable audio and caption options. Use Full mode for captions; beta playback is not verified on your TV.",
+      "description": "Experimental MovieBox provider. Audio and caption choices depend on the selected title; playback is not verified.",
       "version": "0.9.0",
       "author": "ArabibZ",
       "supportedTypes": ["movie", "tv"],
@@ -19,21 +19,21 @@
       "supportsExternalPlayer": true
     },
     {
-      "id": "cinebymom",
-      "name": "Cineby.mom",
-      "description": "English-oriented VixSrc HLS provider. The current script does not attach separate subtitle URLs; embedded tracks or a subtitle add-on may be needed.",
-      "version": "2.1.2",
-      "author": "SafaaSalam",
+      "id": "cinemabox",
+      "name": "CinemaBox",
+      "description": "CinemaBox API scraper for movies and series. The provider attaches subtitle tracks returned by the API; title availability varies.",
+      "version": "1.5",
+      "author": "mo7AmMeD64",
       "supportedTypes": ["movie", "tv"],
-      "filename": "https://raw.githubusercontent.com/SafaaSalam/Arabic-Nuvio/main/providers/cinebymom.js",
+      "filename": "https://raw.githubusercontent.com/mo7AmMeD64/nuvio-plugins/main/providers/cinemabox.js",
       "enabled": true,
-      "hasSettings": true,
-      "contentLanguage": ["en"]
+      "formats": ["mp4"],
+      "contentLanguage": ["en", "ar"]
     },
     {
       "id": "flixmomo",
       "name": "FlixMomo",
-      "description": "English/Arabic-labelled streams. The current script does not attach separate subtitle URLs; subtitle availability depends on the returned stream or a subtitle add-on.",
+      "description": "English/Arabic-labelled stream source. Separate subtitle URLs are not attached by this script.",
       "version": "2.1.2",
       "author": "SafaaSalam",
       "supportedTypes": ["movie", "tv"],
@@ -45,7 +45,7 @@
     {
       "id": "egybeest",
       "name": "EgyBeest",
-      "description": "Arabic-oriented fallback source. The current script does not attach separate subtitle URLs.",
+      "description": "Arabic-oriented movie and series source. Separate subtitle URLs are not attached by this script.",
       "version": "2.1.2",
       "author": "SafaaSalam",
       "supportedTypes": ["movie", "tv"],
