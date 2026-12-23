@@ -1,6 +1,6 @@
 # Selected Eclipsia Streams for Nuvio
 
-A curated four-provider selection from the Eclipsia Nuvio collection. This repository keeps only the manifest; Nuvio downloads each provider script directly from Eclipsia's Codeberg source.
+A curated four-provider selection for Nuvio. Unlike the previous version, the JavaScript provider files are now stored inside this repository instead of being downloaded from external Codeberg URLs.
 
 ## Install
 
@@ -10,35 +10,23 @@ In Nuvio TV, open **Settings → Content & Discovery → Plugins → Add Reposit
 https://raw.githubusercontent.com/ssmayka47/my-cloudstream-repo/main/nuvio-streams/manifest.json
 ```
 
-Use **Plugins**, not **Addons**. After updating an existing installation, open the repository and choose **Refresh** so Nuvio downloads the new provider list.
+Use **Plugins**, not **Addons**. For an existing installation, refresh this repository. If it still shows zero providers, remove the repository from Nuvio and add the same URL again.
 
 ## Included providers
 
-| Provider | Upstream source | Notes |
+| Provider | Source website | Notes |
 |---|---|---|
-| **Mavonyx (MovieBox)** | MovieBox | Supports multiple audio variants and requests external caption tracks when the source API provides them. |
-| **Karnis (Castle)** | Castle | Has language-track selection and attaches subtitle tracks returned by the source. |
-| **Vornix (VegaMovies)** | VegaMovies | Focuses on higher-quality links; audio language depends on the release. |
-| **Hexion (111477)** | 111477 | Multilingual stream metadata; actual languages depend on the title and available releases. |
+| **Mavonyx (MovieBox)** | MovieBox | Multiple audio variants and external captions where provided by the source. |
+| **Karnis (Castle)** | Castle | Selectable audio and subtitle tracks when provided. |
+| **Vornix (VegaMovies)** | VegaMovies | Higher-quality links; audio labels depend on each release. |
+| **Hexion (111477)** | 111477 | Multilingual stream metadata where available. |
 
-I interpreted your “MovieVix” reference as **Mavonyx**, the Eclipsia provider mapped to MovieBox. If you meant a different provider name, tell me and I can swap it in.
+The `contentLanguage` values describe broad provider coverage. They do not guarantee that every title has a particular audio language or subtitle.
 
-## Language and subtitles
+## Source and maintenance
 
-The `contentLanguage` field describes the provider's broad content coverage. It does **not** guarantee that every stream has English audio or Arabic/English subtitles. Mavonyx and Karnis contain explicit subtitle-track retrieval; subtitle availability remains title-dependent. Audio options also vary by release.
+The four JavaScript files are local copies from the public Eclipsia Nuvio source snapshot at https://github.com/alifa69/eclipsia-nuvio. That mirror states that Eclipsia migrated its active development to Codeberg, so these files are a pinned snapshot and will **not** automatically receive upstream updates. The included `LICENSE` file retains the upstream GPL-3.0 license.
 
-Eclipsia's project documentation recommends configuring a TMDB API key under **Settings → Integrations → TMDB Enrichment** for more reliable matching.
+Eclipsia recommends setting a TMDB API key under **Settings → Integrations → TMDB Enrichment** for more reliable matching.
 
-## Scope and limitations
-
-- Four providers are enabled; the ShowBox/Pynvix entry is left out because its script requires a FebBox UI token.
-- The provider scripts are not copied into this repository. They are loaded from the upstream Eclipsia Codeberg project.
-- I have checked the provider names and code structure against the public Eclipsia source snapshot, but I cannot run actual playback tests on your Android TV from here.
-- Upstream websites, APIs, mirrors and stream availability can change independently of this manifest.
-
-## Upstream
-
-- Eclipsia website and install guidance: https://eclipsia.codeberg.page/
-- Eclipsia provider source: https://codeberg.org/eclipsia/nuvio-plugin
-
-This is an independent selection, not an official release by Nuvio or Eclipsia.
+This is an independent selection, not an official release by Nuvio or Eclipsia. Actual stream availability and playback have not been tested on your Android TV.
