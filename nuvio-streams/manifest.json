@@ -1,0 +1,58 @@
+{
+  "name": "Selected Streams",
+  "version": "1.0.0",
+  "description": "A small Nuvio TV scraper list: MovieBox, Cineby.mom, FlixMomo and EgyBeest.",
+  "author": "ssmayka47",
+  "scrapers": [
+    {
+      "id": "moviebox-beta",
+      "name": "MovieBox (Beta)",
+      "description": "Configurable audio and caption options. Use Full mode for captions; beta playback is not verified on your TV.",
+      "version": "0.9.0",
+      "author": "ArabibZ",
+      "supportedTypes": ["movie", "tv"],
+      "filename": "https://raw.githubusercontent.com/ArabibZ/nuvio-providers/master/plugins/moviebox.js",
+      "enabled": true,
+      "hasSettings": true,
+      "contentLanguage": ["en", "hi", "ta", "te", "ko", "ja", "zh", "bn", "ml", "kn"],
+      "formats": ["mp4", "mpd", "m3u8", "mkv"],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "cinebymom",
+      "name": "Cineby.mom",
+      "description": "English-oriented VixSrc HLS provider. The current script does not attach separate subtitle URLs; embedded tracks or a subtitle add-on may be needed.",
+      "version": "2.1.2",
+      "author": "SafaaSalam",
+      "supportedTypes": ["movie", "tv"],
+      "filename": "https://raw.githubusercontent.com/SafaaSalam/Arabic-Nuvio/main/providers/cinebymom.js",
+      "enabled": true,
+      "hasSettings": true,
+      "contentLanguage": ["en"]
+    },
+    {
+      "id": "flixmomo",
+      "name": "FlixMomo",
+      "description": "English/Arabic-labelled streams. The current script does not attach separate subtitle URLs; subtitle availability depends on the returned stream or a subtitle add-on.",
+      "version": "2.1.2",
+      "author": "SafaaSalam",
+      "supportedTypes": ["movie", "tv"],
+      "filename": "https://raw.githubusercontent.com/SafaaSalam/Arabic-Nuvio/main/providers/flixmomo.js",
+      "enabled": true,
+      "hasSettings": true,
+      "contentLanguage": ["en", "ar"]
+    },
+    {
+      "id": "egybeest",
+      "name": "EgyBeest",
+      "description": "Arabic-oriented fallback source. The current script does not attach separate subtitle URLs.",
+      "version": "2.1.2",
+      "author": "SafaaSalam",
+      "supportedTypes": ["movie", "tv"],
+      "filename": "https://raw.githubusercontent.com/SafaaSalam/Arabic-Nuvio/main/providers/egybeest.js",
+      "enabled": true,
+      "hasSettings": true,
+      "contentLanguage": ["ar"]
+    }
+  ]
+}
