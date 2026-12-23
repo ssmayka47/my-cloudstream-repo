@@ -1,7 +1,7 @@
 {
   "name": "Selected Eclipsia Streams",
-  "version": "1.0.2",
-  "description": "Four selected movie and TV providers from the Eclipsia Nuvio collection.",
+  "version": "1.0.3",
+  "description": "Four selected movie and TV providers. Provider JavaScript is hosted locally in this repository.",
   "author": "ssmayka47",
   "scrapers": [
     {
@@ -14,7 +14,7 @@
         "movie",
         "tv"
       ],
-      "filename": "https://codeberg.org/eclipsia/nuvio-plugin/raw/branch/main/providers/mavonyx.js",
+      "filename": "providers/mavonyx.js",
       "enabled": true,
       "formats": [
         "mp4",
@@ -37,7 +37,7 @@
         "movie",
         "tv"
       ],
-      "filename": "https://codeberg.org/eclipsia/nuvio-plugin/raw/branch/main/providers/karnis.js",
+      "filename": "providers/karnis.js",
       "enabled": true,
       "formats": [
         "mp4",
@@ -45,8 +45,7 @@
       ],
       "contentLanguage": [
         "en",
-        "hi",
-        "bn"
+        "hi"
       ]
     },
     {
@@ -59,7 +58,7 @@
         "movie",
         "tv"
       ],
-      "filename": "https://codeberg.org/eclipsia/nuvio-plugin/raw/branch/main/providers/vornix.js",
+      "filename": "providers/vornix.js",
       "enabled": true,
       "formats": [
         "m3u8",
@@ -81,7 +80,7 @@
         "movie",
         "tv"
       ],
-      "filename": "https://codeberg.org/eclipsia/nuvio-plugin/raw/branch/main/providers/hexion.js",
+      "filename": "providers/hexion.js",
       "enabled": true,
       "formats": [
         "mkv",
