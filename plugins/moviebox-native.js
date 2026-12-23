@@ -4,10 +4,11 @@
  * License: GNU GPL v3.0 (see LICENSES/SA7ANI-GPL-3.0.txt).
  *
  * Local changes:
- * - Advertise an int32-high client version_code to avoid the rolling upgrade-notice placeholder.
+ * - Restore the upstream client version code (the earlier max-int spoof was unverified).
  * - Use play-info/v2 first and omit se/ep for movies.
- * - Reject known placeholder URLs and attempt resource-position/v2 or ordinary
- *   subject resource detectors before returning candidates.
+ * - Match MovieBox-Tui's resource/v2 and resource-position/v2 query parameters,
+ *   including the required isVip=true field, and reject known placeholder URLs.
+ * - Retain subject resource-detector fallback.
  */
 var __create = Object.create;
 var __defProp = Object.defineProperty;
@@ -225,7 +226,7 @@ var PACKAGE_INFO = {
   version_name: "4.0.03.0920.03",
   // MovieBox applies a rolling client-version cutoff and can otherwise return an upgrade clip.
   // Keep the advertised version code inside Android's signed int32 range.
-  version_code: 2147483647
+  version_code: 50020130
 };
 var _crypto_js_lib = null;
 try {
@@ -746,7 +747,8 @@ function recoverMovieBoxPlaceholder(subjectId, resourceId, failUrl, playbackHead
         resourceId: String(resourceId),
         failUrl: String(failUrl),
         failCode: "404",
-        resourceNum: "0"
+        resourceNum: "0",
+        isVip: "true"
       });
       const url = `${API_BASE}/wefeed-mobile-bff/subject-api/resource-position/v2?${params.toString()}`;
       const response = yield movieBoxRequest("GET", url, null, playbackHeaders);
@@ -762,6 +764,36 @@ function recoverMovieBoxPlaceholder(subjectId, resourceId, failUrl, playbackHead
     } catch (e) {
       console.warn("[MovieBox] Placeholder recovery failed:", e.message);
       return null;
+    }
+  });
+}
+
+function fetchMovieBoxResources(subjectId, season, episode, isMovie, playbackHeaders) {
+  return __async(this, null, function* () {
+    const params = new URLSearchParams({
+      subjectId: String(subjectId),
+      page: "1",
+      perPage: "20",
+      all: "0",
+      startPosition: "1",
+      endPosition: "1",
+      pagerMode: "2",
+      resolution: "0",
+      isVip: "true"
+    });
+    if (!isMovie && season > 0 && episode > 0) {
+      params.set("se", String(season));
+      params.set("epFrom", String(episode));
+      params.set("epTo", String(episode));
+    }
+    const url = `${API_BASE}/wefeed-mobile-bff/subject-api/resource/v2?${params.toString()}`;
+    try {
+      const response = yield movieBoxRequest("GET", url, null, playbackHeaders);
+      const list = response && response.data && response.data.data && response.data.data.list;
+      return Array.isArray(list) ? list : [];
+    } catch (e) {
+      console.warn("[MovieBox] resource/v2 lookup failed:", e.message);
+      return [];
     }
   });
 }
@@ -838,6 +870,12 @@ function getStreamLinks(subjectId, season = 0, episode = 0, mediaTitle = "", med
           const signCookie = stream.signCookie || null;
           const streamId = stream.id || stream.resourceId || "";
           if (!rawStreamUrl) return;
+          if (!isMovie) {
+            const candidateSeason = stream.se != null ? stream.se : stream.season;
+            const candidateEpisode = stream.ep != null ? stream.ep : stream.episode;
+            if (candidateSeason != null && Number(candidateSeason) !== Number(season)) return;
+            if (candidateEpisode != null && Number(candidateEpisode) !== Number(episode)) return;
+          }
 
           let finalStreamUrl = extractPolicyResource(signCookie) || rawStreamUrl;
 
@@ -905,7 +943,27 @@ function getStreamLinks(subjectId, season = 0, episode = 0, mediaTitle = "", med
           yield* appendCandidate(stream);
         }
 
-        // If play-info only returned placeholders or no streams, inspect the normal
+        // MovieBox also exposes direct mirror resources through resource/v2.
+        // Query it even when play-info returned entries; those entries can be
+        // upgrade-notice clips while the resource list still has real media links.
+        const resourceItems = yield fetchMovieBoxResources(
+          item.id,
+          season,
+          episode,
+          isMovie,
+          playbackHeaders
+        );
+        for (const resourceItem of resourceItems) {
+          yield* appendCandidate({
+            ...resourceItem,
+            url: resourceItem.resourceLink || resourceItem.downloadUrl || resourceItem.url,
+            id: resourceItem.resourceId || resourceItem.id || "",
+            signCookie: resourceItem.signCookie || "",
+            codec: resourceItem.codecName || resourceItem.codec || ""
+          });
+        }
+
+        // If play-info and resource/v2 only returned placeholders or no streams, inspect the normal
         // detail resource detectors. This avoids accepting the ad clip as a "server".
         if (!hasValidStream) {
           const detectors = Array.isArray(playData.resourceDetectors)
