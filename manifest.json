@@ -7,8 +7,8 @@
     {
       "id": "moviebox-native-test",
       "name": "MovieBox (Native JS Test)",
-      "description": "Local MovieBox compatibility build: current-version compatibility, play-info/v2, movie parameter correction, and placeholder-clip rejection.",
-      "version": "1.2.0",
+      "description": "MovieBox compatibility build: play-info/v2 plus resource/v2 mirrors, correct isVip=true placeholder recovery, and ad-clip rejection.",
+      "version": "1.2.1",
       "author": "Chole Bhature / SA7ANI",
       "supportedTypes": [
         "movie",
