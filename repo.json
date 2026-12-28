@@ -1,8 +1,13 @@
 {
-  "name": "My CloudStream Repo",
-  "description": "Personal curated extensions",
-  "manifestVersion": 1,
-  "pluginLists": [
-    "https://raw.githubusercontent.com/ssmayka47/my-cloudstream-repo/main/plugins.json"
+  "name": "Egydead for VyseTV",
+  "plugins": [
+    {
+      "id": "egydead",
+      "name": "Egydead",
+      "version": "1",
+      "note": "Arabic-subtitled films and series - 720p/1080p HLS and MP4",
+      "types": ["movie", "tv"],
+      "url": "egydead.js"
+    }
   ]
 }
